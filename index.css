@@ -1,0 +1,279 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  body {
+    font-family: 'Cairo', 'Inter', 'Tajawal', sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    background-color: #F5F7FB;
+    color: #061B3A;
+  }
+
+  .dark body {
+    background-color: #061B3A;
+    color: #FFFFFF;
+  }
+}
+
+/* El Sewedy Institutional Canvas — Clean Soft Gray & Light Blue / Deep Navy Dark */
+.app-ambient-canvas {
+  background-color: #F5F7FB;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% 0%, rgba(234, 241, 250, 0.95), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 90% 100%, rgba(217, 164, 65, 0.08), transparent 70%);
+}
+
+.dark .app-ambient-canvas {
+  background-color: #061B3A;
+  background-image:
+    radial-gradient(ellipse 60% 45% at 85% 0%, rgba(11, 40, 84, 0.95), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 10% 95%, rgba(217, 164, 65, 0.09), transparent 65%),
+    linear-gradient(180deg, rgba(11, 40, 84, 0.45) 0%, rgba(6, 27, 58, 0.98) 100%);
+}
+
+/* Primary Container Surface (Pure White Light Mode / Rich Navy Dark Mode) */
+.glass-panel {
+  background: #FFFFFF;
+  border: 1px solid rgba(6, 27, 58, 0.10);
+  box-shadow:
+    0 12px 32px -8px rgba(6, 27, 58, 0.08),
+    0 2px 8px -2px rgba(6, 27, 58, 0.04);
+}
+
+.dark .glass-panel {
+  background: linear-gradient(145deg, rgba(11, 40, 84, 0.94), rgba(6, 27, 58, 0.97));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(217, 164, 65, 0.24);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05),
+    0 18px 42px -12px rgba(2, 10, 24, 0.72);
+}
+
+/* Elevated Interactive Card */
+.glass-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(6, 27, 58, 0.10);
+  box-shadow: 0 4px 16px -4px rgba(6, 27, 58, 0.06);
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(217, 164, 65, 0.65);
+  box-shadow: 0 10px 26px -6px rgba(6, 27, 58, 0.12), 0 0 0 1px rgba(217, 164, 65, 0.18);
+}
+
+.dark .glass-card {
+  background: linear-gradient(155deg, rgba(11, 40, 84, 0.90), rgba(6, 27, 58, 0.96));
+  border: 1px solid rgba(217, 164, 65, 0.20);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05),
+    0 10px 26px -8px rgba(2, 10, 24, 0.65);
+}
+
+.dark .glass-card:hover {
+  border-color: rgba(217, 164, 65, 0.60);
+  box-shadow:
+    0 0 22px rgba(217, 164, 65, 0.16),
+    0 12px 28px -8px rgba(2, 10, 24, 0.75);
+}
+
+/* Royal Navy & Gold Accent Card Variant */
+.glass-panel-glow {
+  border-color: rgba(217, 164, 65, 0.42);
+  box-shadow:
+    0 14px 34px -10px rgba(6, 27, 58, 0.14),
+    0 0 20px -6px rgba(217, 164, 65, 0.16);
+}
+
+.dark .glass-panel-glow {
+  border-color: rgba(217, 164, 65, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 0 28px -6px rgba(217, 164, 65, 0.22),
+    0 24px 50px -12px rgba(2, 10, 24, 0.85);
+}
+
+/* Institutional Hero / Navy Banner Surface */
+.navy-section-banner {
+  background: linear-gradient(135deg, #061B3A 0%, #0B2854 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  box-shadow: 0 14px 32px -10px rgba(6, 27, 58, 0.32);
+}
+
+/* Thin Gold Separator Line */
+.gold-divider {
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(217, 164, 65, 0.15) 0%, #D9A441 50%, rgba(217, 164, 65, 0.15) 100%);
+}
+
+/* Primary Action Button — Royal Navy in Light / Luxury Gold in Dark */
+.btn-theme-primary {
+  background: linear-gradient(135deg, #061B3A 0%, #0B2854 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.65);
+  box-shadow: 0 8px 20px -4px rgba(6, 27, 58, 0.30);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-theme-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0B2854 0%, #10356C 100%);
+  border-color: #D9A441;
+  box-shadow: 0 12px 26px -4px rgba(6, 27, 58, 0.40), 0 0 14px rgba(217, 164, 65, 0.28);
+  transform: translateY(-1px);
+}
+
+.dark .btn-theme-primary {
+  background: linear-gradient(135deg, #E5B85B 0%, #D9A441 55%, #C08B27 100%);
+  color: #061B3A;
+  border: 1px solid rgba(236, 197, 114, 0.8);
+  box-shadow: 0 8px 22px -4px rgba(217, 164, 65, 0.35);
+}
+
+.dark .btn-theme-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ECC572 0%, #D9A441 60%, #C89331 100%);
+  box-shadow: 0 12px 28px -3px rgba(217, 164, 65, 0.48);
+  transform: translateY(-1px);
+}
+
+.btn-theme-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Executive Gold CTA Button (Both Modes) */
+.btn-theme-gold {
+  background: linear-gradient(135deg, #E5B85B 0%, #D9A441 60%, #C08B27 100%);
+  color: #061B3A;
+  border: 1px solid rgba(217, 164, 65, 0.85);
+  box-shadow: 0 8px 20px -4px rgba(217, 164, 65, 0.35);
+  transition: all 0.2s ease;
+}
+
+.btn-theme-gold:hover:not(:disabled) {
+  box-shadow: 0 10px 24px -3px rgba(217, 164, 65, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Secondary Surface Button */
+.btn-theme-secondary {
+  background: #FFFFFF;
+  color: #061B3A;
+  border: 1px solid rgba(6, 27, 58, 0.16);
+  transition: all 0.2s ease;
+}
+
+.btn-theme-secondary:hover:not(:disabled) {
+  border-color: #D9A441;
+  background: #EAF1FA;
+  color: #061B3A;
+}
+
+.dark .btn-theme-secondary {
+  background: #0B2854;
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.28);
+}
+
+.dark .btn-theme-secondary:hover:not(:disabled) {
+  border-color: #D9A441;
+  background: #10356C;
+  box-shadow: 0 0 14px rgba(217, 164, 65, 0.18);
+}
+
+/* Active Sidebar Navigation Pill — Matches Navy & Gold Reference */
+.nav-active-pill {
+  background: linear-gradient(135deg, #061B3A 0%, #0B2854 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.72);
+  box-shadow: 0 6px 20px -4px rgba(6, 27, 58, 0.35);
+}
+
+.dark .nav-active-pill {
+  background: linear-gradient(135deg, rgba(217, 164, 65, 0.20) 0%, rgba(11, 40, 84, 0.95) 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.75);
+  box-shadow:
+    inset 0 0 12px rgba(217, 164, 65, 0.14),
+    0 6px 18px rgba(2, 10, 24, 0.45);
+}
+
+/* Form Input System */
+.input-futuristic {
+  background-color: #FFFFFF;
+  color: #061B3A;
+  border: 1px solid rgba(6, 27, 58, 0.18);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.input-futuristic::placeholder {
+  color: #64748B;
+}
+
+.input-futuristic:focus {
+  outline: none;
+  border-color: #D9A441;
+  box-shadow: 0 0 0 3px rgba(217, 164, 65, 0.22);
+}
+
+.dark .input-futuristic {
+  background-color: #061B3A;
+  color: #FFFFFF;
+  border: 1px solid rgba(217, 164, 65, 0.28);
+}
+
+.dark .input-futuristic::placeholder {
+  color: #94A3B8;
+}
+
+.dark .input-futuristic:focus {
+  outline: none;
+  border-color: #D9A441;
+  box-shadow: 0 0 0 3px rgba(217, 164, 65, 0.25);
+}
+
+/* Custom smooth scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 27, 58, 0.22);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(217, 164, 65, 0.30);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D9A441;
+}
+
+/* Subtle keyframe enter animation */
+.animate-enter {
+  animation: fade-in-up 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print styles for official school reports */
+@media print {
+  body {
+    background: white !important;
+    color: #061B3A !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
